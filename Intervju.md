@@ -7,3 +7,4 @@
 7.Da li je okej da nakon prozora gdje su pravila bude prozor vezan za podatke korisnika tj. ime, prezime, lična karta, država iz koje se glasa itd i da taj prozor posjeduje validaciju i zahtjeva ispravno unosenje?
  8.Ovaj prozor bi kao i prošli imao dugme sa opcijom dalje koji bi u slučaju ispravnog unosa vodio ga prozoru za glasanje dok bi u slučaju nepravilnog unosa vodio ka alert prozoru?
 9.Da li moj projekat treba da sadrži neke elemente vezane za baze tj. admina i običnog korisnika i da li da aplikacija treba da pamti unose korisnika radi statistike tj. koliko je neki kandidat izglasan i koji je korisnik za kojeg kandidata glasao?
+PS. Ovo je samo šturo opisano, naravno neke dodatke bi dodao naknadno.
