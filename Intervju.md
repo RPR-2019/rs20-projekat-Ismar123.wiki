@@ -8,3 +8,15 @@
  8.Ovaj prozor bi kao i prošli imao dugme sa opcijom dalje koji bi u slučaju ispravnog unosa vodio ga prozoru za glasanje dok bi u slučaju nepravilnog unosa vodio ka alert prozoru?
 9.Da li moj projekat treba da sadrži neke elemente vezane za baze tj. admina i običnog korisnika i da li da aplikacija treba da pamti unose korisnika radi statistike tj. koliko je neki kandidat izglasan i koji je korisnik za kojeg kandidata glasao?
 PS. Ovo je samo šturo opisano, naravno neke dodatke bi dodao naknadno.
+
+### Odgovori na pitanja
+
+1. Nije tačno definisano na šta se trebate ograničiti. Odaberite jedan nivo ili uvedite oba.
+2. Da, lični podaci za identifikaciju glasača su neophodni.
+3. Da, neka aplikacija funkcioniše slično kao i glasački listići.
+4. Da, obavezno je unijeti podatak države iz koje se glasa.
+5. Omogućite korisnicima poništavanje pogrešnog izbora ili odustajanje od glasanja.
+6. Da, poželjno je korisnicima opisati na koji način se glasa, objasniti sva pravila kako bi njihovi glasovi bili validni. Kada korisnik već uđe u prozor na kojem se glasa, omogućite mu da klikom na neki button unutar tog prozora ima kraći opis pravila.
+7. Da.
+8. Poželjno je prikazati alert ako je neki od podataka nevalidan.
+9. Projekat mora imati bazu podataka koja sadrži sve informacije i o kandidatima i o glasačima, kako bi se glasovi mogli prikupiti. 
